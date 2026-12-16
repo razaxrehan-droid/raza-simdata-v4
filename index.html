@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALI RAZA SIM DATA - Advanced Console 2026</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylish Light-Theme Fonts: Cormorant Garamond, Plus Jakarta Sans & JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700;1,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        nameFont: ['Cormorant Garamond', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #faf7f2;
+            background-image:
+                radial-gradient(at 8% 12%, rgba(249, 115, 22, 0.12) 0px, transparent 42%),
+                radial-gradient(at 92% 14%, rgba(168, 85, 247, 0.11) 0px, transparent 42%),
+                radial-gradient(at 50% 95%, rgba(14, 165, 233, 0.10) 0px, transparent 48%);
+        }
+
+        .soft-surface {
+            background: rgba(255, 255, 255, 0.84);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(226, 232, 240, 0.95);
+            box-shadow: 0 14px 35px -16px rgba(15, 23, 42, 0.08);
+        }
+
+        .hero-surface {
+            background: linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 250, 244, 0.92) 100%);
+            border: 1px solid rgba(251, 146, 60, 0.28);
+            box-shadow: 0 22px 50px -18px rgba(234, 88, 12, 0.12);
+        }
+
+        .result-surface {
+            background: #ffffff;
+            border: 1px solid rgba(203, 213, 225, 0.9);
+            box-shadow: 0 16px 38px -18px rgba(15, 23, 42, 0.10);
+        }
+
+        .field-pill {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+
+        .field-pill:hover {
+            background: #fff7ed;
+            border-color: #fdba74;
+        }
+
+        .brand-italic {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+        }
+
+        .btn-sunset {
+            background: linear-gradient(135deg, #ea580c 0%, #db2777 100%);
+            box-shadow: 0 10px 22px -8px rgba(234, 88, 12, 0.55);
+            transition: all 0.2s ease;
+        }
+
+        .btn-sunset:hover {
+            background: linear-gradient(135deg, #c2410c 0%, #be185d 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 14px 26px -8px rgba(219, 39, 119, 0.55);
+        }
+
+        /* Window Splash Overlay */
+        #welcomeSplash {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(250, 247, 242, 0.96);
+            backdrop-filter: blur(14px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            transition: opacity 0.6s ease;
+        }
+
+        #welcomeSplash.splash-out {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* Spinning Window Entrance */
+        @keyframes windowSpinIn {
+            0% {
+                opacity: 0;
+                transform: perspective(900px) rotate(-145deg) scale(0.35);
+            }
+            65% {
+                opacity: 1;
+                transform: perspective(900px) rotate(8deg) scale(1.03);
+            }
+            100% {
+                opacity: 1;
+                transform: perspective(900px) rotate(0deg) scale(1);
+            }
+        }
+
+        .spin-window {
+            background: #ffffff;
+            border: 1.5px solid rgba(251, 146, 60, 0.35);
+            box-shadow: 0 28px 65px -15px rgba(15, 23, 42, 0.18);
+            border-radius: 32px;
+            max-width: 390px;
+            width: 100%;
+            overflow: hidden;
+            animation: windowSpinIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes barSweep {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+
+        .bar-sweep {
+            animation: barSweep 2.2s ease-in-out forwards;
+        }
+
+        /* Content & Data Reveal Animation */
+        @keyframes cardPopUp {
+            0% {
+                opacity: 0;
+                transform: translateY(18px) scale(0.97);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .anim-item {
+            opacity: 0;
+            animation: cardPopUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Alone WhatsApp Icon Button */
+        .wa-alone {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 90;
+            width: 56px;
+            height: 56px;
+            border-radius: 9999px;
+            background: #25D366;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 26px -6px rgba(37, 211, 102, 0.65);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .wa-alone:hover {
+            transform: scale(1.08) translateY(-2px);
+            box-shadow: 0 16px 32px -6px rgba(37, 211, 102, 0.8);
+        }
+
+        /* Toast Notification */
+        #toast {
+            visibility: hidden;
+            min-width: 230px;
+            background: #0f172a;
+            color: #fff7ed;
+            text-align: center;
+            border-radius: 14px;
+            padding: 12px 18px;
+            position: fixed;
+            z-index: 100;
+            left: 24px;
+            bottom: 24px;
+            font-weight: 700;
+            font-size: 13px;
+            box-shadow: 0 14px 30px rgba(15, 23, 42, 0.22);
+            transition: all 0.25s ease;
+            transform: translateY(16px);
+            opacity: 0;
+        }
+
+        #toast.show {
+            visibility: visible;
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ea580c; }
+    </style>
+</head>
+<body class="text-slate-800 font-sans min-h-screen flex flex-col justify-between antialiased selection:bg-orange-500 selection:text-white relative overflow-x-hidden">
+
+    <!-- Spinning Window Welcome Overlay -->
+    <div id="welcomeSplash">
+        <div class="spin-window">
+            <div class="px-5 py-3 bg-orange-50/80 border-b border-orange-100 flex items-center justify-between text-[10px] font-mono font-bold text-orange-800 uppercase tracking-widest">
+                <span>WELCOME WINDOW</span>
+                <span>2026</span>
+            </div>
+
+            <div class="p-7 text-center space-y-4">
+                <!-- Large Logo Picture -->
+                <div class="w-32 h-32 mx-auto rounded-3xl overflow-hidden border-2 border-orange-200 shadow-lg bg-slate-900">
+                    <img src="https://fak-h.jokerkeep057.workers.dev/UczqU" alt="ALI RAZA Logo" class="w-full h-full object-cover">
+                </div>
+
+                <div>
+                    <p class="text-[11px] font-mono font-bold uppercase tracking-[0.2em] text-orange-600">Welcome</p>
+                    <h2 class="brand-italic text-3xl text-slate-900 leading-tight mt-0.5">Ali Raza SIM DATA</h2>
+                    <p class="text-xs font-mono font-semibold text-slate-500 mt-1">TEAM RAZA 🚩🌝</p>
+                </div>
+
+                <div class="w-full h-2 bg-orange-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-orange-500 to-pink-600 rounded-full bar-sweep"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="soft-surface sticky top-0 z-50 border-b border-slate-200/80 px-4 lg:px-8 py-3.5">
+        <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center space-x-3.5">
+                <!-- Large Logo Picture in Navbar -->
+                <div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-orange-300 shadow-md bg-slate-900 flex items-center justify-center shrink-0">
+                    <img src="https://fak-h.jokerkeep057.workers.dev/UczqU" alt="ALI RAZA Logo" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 flex items-baseline gap-2 leading-none">
+                        <span class="brand-italic text-3xl text-slate-950">Ali Raza</span>
+                        <span class="text-xs sm:text-sm font-mono font-extrabold tracking-widest text-orange-600 uppercase">SIM DATA</span>
+                    </h1>
+                    <p class="text-[10px] text-slate-500 font-mono font-bold tracking-[0.16em] uppercase mt-1">TEAM RAZA 🚩🌝 • 2026 EDITION</p>
+                </div>
+            </div>
+
+            <!-- Live Time, IP & Battery -->
+            <div class="flex items-center gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-orange-50 border border-orange-200/80 text-orange-950 text-[11px] font-mono font-bold">
+                    <i class="fa-regular fa-clock text-orange-600"></i>
+                    <span id="liveClock">--:--:--</span>
+                </div>
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[11px] font-mono font-bold">
+                    <i class="fa-solid fa-globe text-sky-600"></i>
+                    <span class="text-slate-500">IP:</span>
+                    <span id="visitorIp" class="text-slate-950">Detecting...</span>
+                </div>
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-950 text-[11px] font-mono font-bold">
+                    <i id="batteryIcon" class="fa-solid fa-battery-three-quarters text-emerald-600"></i>
+                    <span id="visitorBattery">--%</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-7 flex-grow space-y-6 z-10">
+
+        <!-- STATUS / TESTING BANNER -->
+        <div class="soft-surface rounded-2xl p-3.5 px-5 flex items-center justify-between text-xs anim-item" style="animation-delay: 0.15s;">
+            <div class="flex items-center gap-2.5 text-slate-600">
+                <span class="w-7 h-7 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center">
+                    <i class="fa-solid fa-microchip animate-spin"></i>
+                </span>
+                <span>Engine Status: <strong class="text-slate-900 font-bold">Testing & Live Sync active</strong></span>
+            </div>
+            <div class="text-emerald-800 font-mono font-bold text-[11px] bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                100% Original
+            </div>
+        </div>
+
+        <!-- SEARCH CONSOLE SECTION (Hamesha Upar) -->
+        <div class="hero-surface rounded-3xl p-6 sm:p-8 relative overflow-hidden anim-item" style="animation-delay: 0.3s;">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-3.5 border-b border-orange-100">
+                <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 uppercase tracking-wider flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </span>
+                    Query Search Console
+                </h3>
+                <span class="text-[10px] font-mono font-bold text-orange-800 bg-orange-50 px-3 py-1 rounded-full border border-orange-200">TEAM RAZA 🚩🌝 SECURE API</span>
+            </div>
+
+            <!-- Search Form -->
+            <form id="searchForm" class="space-y-3">
+                <div class="relative flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="relative flex-grow">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-orange-600 text-base">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            placeholder="Enter 03XXXXXXXXX or CNIC (e.g. 35202...)" 
+                            required
+                            class="w-full bg-white border border-slate-200 rounded-2xl pl-11 pr-4 py-4 text-sm sm:text-base text-slate-900 placeholder-slate-400 font-mono font-semibold focus:outline-none focus:border-orange-500 focus:ring-4 focus:ring-orange-500/10 shadow-xs transition"
+                        >
+                    </div>
+                    <button 
+                        type="submit" 
+                        class="btn-sunset px-7 py-4 text-white font-extrabold text-xs sm:text-sm tracking-wider rounded-2xl flex items-center justify-center gap-2 cursor-pointer shrink-0 uppercase"
+                    >
+                        <span>QUERY</span>
+                        <i class="fa-solid fa-bolt"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Loading Overlay -->
+        <div id="loadingOverlay" style="display:none;" class="soft-surface rounded-2xl p-6 text-center space-y-2.5 anim-item">
+            <div class="inline-flex items-center justify-center w-10 h-10 rounded-2xl bg-orange-100 text-orange-600 text-base">
+                <i class="fa-solid fa-database animate-spin"></i>
+            </div>
+            <div class="text-xs font-mono text-slate-800 font-bold">Extracting records from TEAM RAZA 🚩🌝 node...</div>
+        </div>
+
+        <!-- RESULTS SECTION (Search Box Ke Neche) -->
+        <div id="resultsSection" class="space-y-4"></div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="soft-surface border-t border-slate-200/80 mt-8 py-4 px-4 z-10">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+            <div class="flex items-center space-x-2">
+                <span class="brand-italic text-xl text-slate-900">Ali Raza</span>
+                <span class="font-extrabold text-slate-700">SIM DATA</span>
+                <span>&bull;</span>
+                <span class="font-mono font-bold text-[11px] text-orange-700">TEAM RAZA 🚩🌝 (2026)</span>
+            </div>
+            <div class="text-[11px] font-mono font-semibold text-slate-500">
+                Status: <span class="text-emerald-700 font-bold">100% Original & Operational</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Icon Alone (No Number Shown Outside) -->
+    <a 
+        href="https://wa.me/923556020777" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="wa-alone"
+        aria-label="WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Toast Notification Element -->
+    <div id="toast">Data Copied Successfully!</div>
+
+    <!-- JavaScript Script -->
+    <script>
+        // Spinning Window Splash Auto Dismiss
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                const splash = document.getElementById('welcomeSplash');
+                if (splash) {
+                    splash.classList.add('splash-out');
+                    setTimeout(() => splash.remove(), 650);
+                }
+            }, 2350);
+        });
+
+        // Live Real-Time Clock
+        function updateLiveClock() {
+            const clockEl = document.getElementById('liveClock');
+            if (!clockEl) return;
+            const now = new Date();
+            clockEl.textContent = now.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+        }
+        updateLiveClock();
+        setInterval(updateLiveClock, 1000);
+
+        // Detect Visitor IP Address
+        async function loadVisitorIP() {
+            const ipEl = document.getElementById('visitorIp');
+            try {
+                const res = await fetch('https://api.ipify.org?format=json');
+                const data = await res.json();
+                ipEl.textContent = data.ip || 'Unavailable';
+            } catch {
+                try {
+                    const res2 = await fetch('https://ipapi.co/json/');
+                    const data2 = await res2.json();
+                    ipEl.textContent = data2.ip || 'Unavailable';
+                } catch {
+                    ipEl.textContent = 'Protected';
+                }
+            }
+        }
+
+        // Detect Visitor Battery Status
+        function loadVisitorBattery() {
+            const batEl = document.getElementById('visitorBattery');
+            const iconEl = document.getElementById('batteryIcon');
+
+            if ('getBattery' in navigator) {
+                navigator.getBattery().then(battery => {
+                    function updateBatteryUI() {
+                        const level = Math.round(battery.level * 100);
+                        const charging = battery.charging;
+                        batEl.textContent = `${level}%${charging ? ' ⚡' : ''}`;
+
+                        if (charging) {
+                            iconEl.className = 'fa-solid fa-bolt text-amber-500';
+                        } else if (level <= 20) {
+                            iconEl.className = 'fa-solid fa-battery-quarter text-rose-600';
+                        } else if (level <= 50) {
+                            iconEl.className = 'fa-solid fa-battery-half text-amber-600';
+                        } else if (level <= 80) {
+                            iconEl.className = 'fa-solid fa-battery-three-quarters text-emerald-600';
+                        } else {
+                            iconEl.className = 'fa-solid fa-battery-full text-emerald-600';
+                        }
+                    }
+                    updateBatteryUI();
+                    battery.addEventListener('levelchange', updateBatteryUI);
+                    battery.addEventListener('chargingchange', updateBatteryUI);
+                }).catch(() => {
+                    batEl.textContent = 'N/A';
+                });
+            } else {
+                batEl.textContent = 'N/A';
+            }
+        }
+
+        loadVisitorIP();
+        loadVisitorBattery();
+
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                showToast("Copied to Clipboard!");
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            toast.innerText = msg;
+            toast.className = "show";
+            setTimeout(() => { toast.className = toast.className.replace("show", ""); }, 3000);
+        }
+
+        // Search Form Handler
+        document.getElementById('searchForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const query = document.getElementById('searchInput').value.trim();
+            if (!query) return;
+            
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            const resultsSection = document.getElementById('resultsSection');
+            
+            loadingOverlay.style.display = 'block';
+            resultsSection.innerHTML = '';
+            
+            try {
+                const response = await fetch(`https://sim-db-api.faizankhichi.me/?search=${encodeURIComponent(query)}`);
+                const data = await response.json();
+                
+                if (data.ok && data.data && data.data.length > 0) {
+                    let html = '';
+                    
+                    // Summary status badge with animation
+                    html += `
+                        <div class="soft-surface p-3.5 px-5 rounded-2xl flex items-center justify-between text-xs text-slate-800 anim-item" style="animation-delay: 0.05s;">
+                            <div class="font-bold flex items-center gap-2"><i class="fa-solid fa-database text-orange-600"></i> Records Found: <span class="text-slate-950 font-black font-mono bg-orange-100 px-2.5 py-0.5 rounded-full border border-orange-200">${data.data.length}</span></div>
+                            <div class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-mono font-bold text-[11px]"><i class="fa-solid fa-bolt text-emerald-600"></i> ${data.cached === 'yes' ? 'Cached Node' : 'Live Fast Sync'}</div>
+                        </div>
+                    `;
+                    
+                    data.data.forEach((item, index) => {
+                        const delay = (index + 1) * 0.14;
+                        html += `
+                            <div class="result-surface p-5 sm:p-6 rounded-3xl space-y-4 anim-item" style="animation-delay: ${delay}s;">
+                                <div class="flex justify-between items-center pb-3 border-b border-slate-100">
+                                    <span class="text-xs font-mono text-orange-800 bg-orange-50 px-3.5 py-1.5 rounded-full border border-orange-200 font-bold flex items-center gap-2">
+                                        <i class="fa-solid fa-sim-card text-orange-600"></i> RECORD #${index + 1}
+                                    </span>
+                                    <button class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-xs text-white transition flex items-center gap-1.5 cursor-pointer font-bold" onclick="copyCardData(${index})">
+                                        <i class="fa-regular fa-copy text-orange-400"></i> Copy Full Record
+                                    </button>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+                                    <div class="field-pill p-4 rounded-2xl flex justify-between items-center">
+                                        <div><span class="text-slate-400 block text-[10px] font-mono uppercase font-bold tracking-wider mb-1">Mobile Number</span><span class="text-orange-700 font-mono font-extrabold text-sm">${item.nbr || 'N/A'}</span></div>
+                                        <button class="w-8 h-8 rounded-xl bg-white border border-slate-200 hover:border-orange-400 text-slate-600 hover:text-orange-600 transition flex items-center justify-center cursor-pointer" onclick="copyToClipboard('${item.nbr || ''}')"><i class="fa-regular fa-copy"></i></button>
+                                    </div>
+                                    <div class="field-pill p-4 rounded-2xl flex justify-between items-center">
+                                        <div><span class="text-slate-400 block text-[10px] font-mono uppercase font-bold tracking-wider mb-1">Subscriber Name</span><span class="brand-italic text-slate-950 text-xl">${item.nam || 'N/A'}</span></div>
+                                        <button class="w-8 h-8 rounded-xl bg-white border border-slate-200 hover:border-orange-400 text-slate-600 hover:text-orange-600 transition flex items-center justify-center cursor-pointer" onclick="copyToClipboard('${item.nam || ''}')"><i class="fa-regular fa-copy"></i></button>
+                                    </div>
+                                    <div class="field-pill p-4 rounded-2xl flex justify-between items-center">
+                                        <div><span class="text-slate-400 block text-[10px] font-mono uppercase font-bold tracking-wider mb-1">CNIC / ID Card</span><span class="text-slate-950 font-mono font-extrabold text-sm">${item.cni || 'N/A'}</span></div>
+                                        <button class="w-8 h-8 rounded-xl bg-white border border-slate-200 hover:border-orange-400 text-slate-600 hover:text-orange-600 transition flex items-center justify-center cursor-pointer" onclick="copyToClipboard('${item.cni || ''}')"><i class="fa-regular fa-copy"></i></button>
+                                    </div>
+                                    <div class="field-pill p-4 rounded-2xl flex justify-between items-center sm:col-span-2">
+                                        <div class="flex-grow pr-3"><span class="text-slate-400 block text-[10px] font-mono uppercase font-bold tracking-wider mb-1">Registered Address</span><span class="text-slate-800 font-semibold leading-relaxed">${item.adr || 'N/A'}</span></div>
+                                        <button class="w-8 h-8 rounded-xl bg-white border border-slate-200 hover:border-orange-400 text-slate-600 hover:text-orange-600 transition flex items-center justify-center flex-shrink-0 cursor-pointer" onclick="copyToClipboard('${item.adr || ''}')"><i class="fa-regular fa-copy"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    });
+                    
+                    resultsSection.innerHTML = html;
+                    window.searchResults = data.data;
+                } else {
+                    resultsSection.innerHTML = `
+                        <div class="soft-surface p-6 rounded-2xl text-center text-rose-700 text-xs font-mono font-bold border border-rose-200 bg-rose-50/80 anim-item">
+                            <i class="fa-solid fa-triangle-exclamation text-base mb-1.5 block"></i> No records found matching query "${query}"
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                resultsSection.innerHTML = `
+                    <div class="soft-surface p-6 rounded-2xl text-center text-rose-700 text-xs font-mono font-bold border border-rose-200 bg-rose-50/80 anim-item">
+                        <i class="fa-solid fa-triangle-exclamation text-base mb-1.5 block"></i> API connection error or rate limit reached.
+                    </div>
+                `;
+            } finally {
+                loadingOverlay.style.display = 'none';
+            }
+        });
+
+        function copyCardData(index) {
+            if (window.searchResults && window.searchResults[index]) {
+                const item = window.searchResults[index];
+                const text = `ALI RAZA SIM DATA (TEAM RAZA 🚩🌝):\nNumber: ${item.nbr || 'N/A'}\nName: ${item.nam || 'N/A'}\nCNIC: ${item.cni || 'N/A'}\nAddress: ${item.adr || 'N/A'}`;
+                copyToClipboard(text);
+            }
+        }
+    </script>
+</body>
+</html>
