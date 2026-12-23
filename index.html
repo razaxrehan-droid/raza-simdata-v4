@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALI RAZA SIM DATA · PREMIUM CONSOLE 2026</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700;1,800;1,900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        onyx: { 50: '#f6f6f7', 100: '#e2e3e6', 200: '#c5c6cc', 300: '#a0a2ac', 400: '#7c7e8b', 500: '#61636f', 600: '#4b4d57', 700: '#3d3f47', 800: '#35363d', 900: '#1e1f24', 950: '#121217' },
+                        gold: { 50: '#fffdf0', 100: '#fff9d6', 200: '#fff19c', 300: '#ffe45c', 400: '#ffd42a', 500: '#f5b800', 600: '#d49300', 700: '#b06a00', 800: '#8a5300', 900: '#6e4400', 950: '#3d2400' },
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #0b0b10;
+            background-image:
+                radial-gradient(ellipse at 12% 10%, rgba(212, 147, 0, 0.10) 0%, transparent 50%),
+                radial-gradient(ellipse at 88% 16%, rgba(245, 184, 0, 0.07) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 92%, rgba(212, 147, 0, 0.05) 0%, transparent 50%);
+            font-family: 'Inter', sans-serif;
+            color: #f1f0ec;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glass-premium {
+            background: rgba(18, 18, 23, 0.78);
+            backdrop-filter: blur(26px) saturate(1.3);
+            -webkit-backdrop-filter: blur(26px) saturate(1.3);
+            border: 1px solid rgba(212, 147, 0, 0.15);
+            box-shadow: 0 8px 40px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 244, 156, 0.05);
+        }
+
+        .glass-card {
+            background: linear-gradient(165deg, rgba(24, 24, 32, 0.88) 0%, rgba(14, 14, 20, 0.92) 100%);
+            backdrop-filter: blur(32px) saturate(1.2);
+            -webkit-backdrop-filter: blur(32px) saturate(1.2);
+            border: 1px solid rgba(212, 147, 0, 0.12);
+            box-shadow: 0 12px 48px -16px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+        }
+
+        .glass-card-gold {
+            background: linear-gradient(165deg, rgba(30, 26, 16, 0.92) 0%, rgba(18, 18, 23, 0.95) 100%);
+            backdrop-filter: blur(32px) saturate(1.2);
+            border: 1px solid rgba(212, 147, 0, 0.25);
+            box-shadow: 0 12px 48px -16px rgba(0, 0, 0, 0.7), 0 0 30px -10px rgba(212, 147, 0, 0.08);
+        }
+
+        .data-field {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .data-field:hover {
+            background: rgba(212, 147, 0, 0.05);
+            border-color: rgba(212, 147, 0, 0.2);
+            box-shadow: 0 0 20px -8px rgba(212, 147, 0, 0.08);
+        }
+
+        .btn-gold {
+            background: linear-gradient(145deg, #d49300 0%, #f5b800 45%, #ffd42a 80%, #d49300 100%);
+            background-size: 200% auto;
+            box-shadow: 0 6px 24px -6px rgba(212, 147, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            color: #0b0b10;
+            font-weight: 800;
+        }
+        .btn-gold:hover {
+            background-position: right center;
+            transform: translateY(-2px) scale(1.01);
+            box-shadow: 0 12px 32px -8px rgba(212, 147, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        }
+
+        .text-gold-grad {
+            background: linear-gradient(135deg, #f5b800 0%, #ffd42a 40%, #d49300 70%, #fff19c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .shimmer-border {
+            background: linear-gradient(90deg, transparent 0%, rgba(212, 147, 0, 0.06) 25%, rgba(212, 147, 0, 0.12) 50%, rgba(212, 147, 0, 0.06) 75%, transparent 100%);
+            background-size: 200% auto;
+            animation: shimmerBorder 3s linear infinite;
+        }
+        @keyframes shimmerBorder {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+
+        /* Splash */
+        #welcomeSplash {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(11, 11, 16, 0.97);
+            backdrop-filter: blur(20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            transition: opacity 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+        #welcomeSplash.splash-out {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        @keyframes splashRotateIn {
+            0% { opacity: 0; transform: perspective(1000px) rotate(-155deg) scale(0.25) translateY(40px); }
+            70% { opacity: 1; transform: perspective(1000px) rotate(6deg) scale(1.02) translateY(0); }
+            100% { opacity: 1; transform: perspective(1000px) rotate(0deg) scale(1) translateY(0); }
+        }
+        .splash-card {
+            animation: splashRotateIn 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            max-width: 380px;
+            width: 100%;
+            background: linear-gradient(165deg, rgba(20, 20, 28, 0.95) 0%, rgba(12, 12, 18, 0.98) 100%);
+            border: 1px solid rgba(212, 147, 0, 0.2);
+            border-radius: 28px;
+            overflow: hidden;
+        }
+
+        @keyframes barAdvance {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .bar-advance {
+            animation: barAdvance 2.0s ease-in-out forwards;
+        }
+
+        @keyframes cardRise {
+            0% { opacity: 0; transform: translateY(22px) scale(0.96); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .anim-rise {
+            opacity: 0;
+            animation: cardRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .premium-input {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #f1f0ec;
+            transition: all 0.3s ease;
+        }
+        .premium-input:focus {
+            background: rgba(212, 147, 0, 0.04);
+            border-color: rgba(212, 147, 0, 0.35);
+            box-shadow: 0 0 0 4px rgba(212, 147, 0, 0.06), 0 0 24px -8px rgba(212, 147, 0, 0.08);
+            outline: none;
+        }
+        .premium-input::placeholder {
+            color: rgba(255, 255, 255, 0.25);
+        }
+
+        .api-badge {
+            background: rgba(212, 147, 0, 0.08);
+            border: 1px solid rgba(212, 147, 0, 0.12);
+            color: #ffd42a;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 999px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-track { background: #121217; }
+        ::-webkit-scrollbar-thumb { background: rgba(212, 147, 0, 0.25); border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(212, 147, 0, 0.45); }
+
+        #toast {
+            position: fixed;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: rgba(18, 18, 23, 0.92);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 147, 0, 0.15);
+            border-radius: 16px;
+            padding: 14px 28px;
+            color: #ffd42a;
+            font-weight: 700;
+            font-size: 13px;
+            font-family: 'JetBrains Mono', monospace;
+            z-index: 100;
+            box-shadow: 0 16px 48px -12px rgba(0, 0, 0, 0.7);
+            opacity: 0;
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            pointer-events: none;
+        }
+        #toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+            pointer-events: auto;
+        }
+
+        .wa-premium {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 90;
+            width: 60px;
+            height: 60px;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #1f5e3a 0%, #25D366 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 12px 32px -8px rgba(37, 211, 102, 0.35);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .wa-premium:hover {
+            transform: translateY(-3px) scale(1.04);
+            box-shadow: 0 20px 44px -8px rgba(37, 211, 102, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SPLASH                                                       -->
+    <!-- ============================================================ -->
+    <div id="welcomeSplash">
+        <div class="splash-card">
+            <div class="px-5 py-3 flex items-center justify-between border-b border-white/5">
+                <span class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-gold-500/70">BOOT SEQUENCE</span>
+                <span class="text-[9px] font-mono font-bold text-gold-500/50">2026</span>
+            </div>
+            <div class="p-8 text-center space-y-5">
+                <div class="w-28 h-28 mx-auto rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg shadow-gold-500/5">
+                    <img src="https://fak-h.jokerkeep057.workers.dev/UczqU" alt="ALI RAZA" class="w-full h-full object-cover" />
+                </div>
+                <div>
+                    <div class="text-[10px] font-mono font-bold uppercase tracking-[0.28em] text-gold-500/60 mb-1">✦ PREMIUM ACCESS ✦</div>
+                    <h2 class="font-heading italic text-4xl text-gold-grad leading-tight">Ali Raza</h2>
+                    <p class="text-xs font-mono font-semibold text-white/30 mt-1.5 tracking-wider">┃ SIM DATA CONSOLE ┃</p>
+                </div>
+                <div class="w-full h-1.5 bg-white/5 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-gold-700 via-gold-500 to-gold-400 rounded-full bar-advance"></div>
+                </div>
+                <p class="text-[10px] font-mono text-white/20 font-bold tracking-[0.3em] uppercase">Initializing Secure Node...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- HEADER                                                       -->
+    <!-- ============================================================ -->
+    <header class="glass-premium sticky top-0 z-50 border-b border-gold-500/10 px-4 lg:px-10 py-3.5">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center space-x-4">
+                <div class="w-12 h-12 rounded-xl overflow-hidden border border-gold-500/20 shadow-lg flex-shrink-0 bg-onyx-950">
+                    <img src="https://fak-h.jokerkeep057.workers.dev/UczqU" alt="Logo" class="w-full h-full object-cover" />
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-heading italic font-black leading-none flex items-baseline gap-2">
+                        <span class="text-gold-grad">Ali Raza</span>
+                        <span class="text-[10px] sm:text-xs font-mono font-extrabold tracking-[0.18em] text-gold-500/70 uppercase">SIM DATA</span>
+                    </h1>
+                    <p class="text-[9px] text-white/25 font-mono font-bold tracking-[0.22em] uppercase mt-1">TEAM RAZA 🚩🌝 · 2026 EDITION</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/5 text-gold-500/80 text-[10px] font-mono font-bold">
+                    <i class="fa-regular fa-clock text-gold-500/60"></i>
+                    <span id="liveClock">--:--:--</span>
+                </div>
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/5 text-white/60 text-[10px] font-mono font-bold">
+                    <i class="fa-solid fa-globe text-gold-500/50"></i>
+                    <span id="visitorIp" class="text-white/80">Detecting...</span>
+                </div>
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/5 text-emerald-400/80 text-[10px] font-mono font-bold">
+                    <i id="batteryIcon" class="fa-solid fa-battery-three-quarters text-emerald-400/70"></i>
+                    <span id="visitorBattery">--%</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- MAIN                                                         -->
+    <!-- ============================================================ -->
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-7 py-8 flex-grow space-y-7 z-10">
+
+        <!-- STATUS BANNER -->
+        <div class="glass-card rounded-2xl px-5 py-3.5 flex items-center justify-between text-xs anim-rise" style="animation-delay: 0.1s;">
+            <div class="flex items-center gap-2.5 text-white/50">
+                <span class="w-7 h-7 rounded-lg bg-gold-500/10 text-gold-500 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </span>
+                <span>Engine: <strong class="text-white/80 font-bold">Live & Secure</strong></span>
+            </div>
+            <div class="text-[10px] font-mono font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-full border border-emerald-500/15 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                100% Operational
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- SEARCH CONSOLE                                               -->
+        <!-- ============================================================ -->
+        <div class="glass-card-gold rounded-3xl p-6 sm:p-8 relative overflow-hidden anim-rise" style="animation-delay: 0.2s;">
+            <div class="absolute top-0 left-10 right-10 h-[1.5px] shimmer-border"></div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-4 border-b border-white/5">
+                <h3 class="text-xs sm:text-sm font-extrabold text-white/80 uppercase tracking-[0.12em] flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-lg bg-gold-500/10 text-gold-500 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </span>
+                    Query Search Console
+                </h3>
+                <!-- Auto API Badge — shows which API served current data -->
+                <span id="activeApiBadge" class="api-badge">
+                    <i class="fa-solid fa-database text-[8px] mr-1"></i> Auto
+                </span>
+            </div>
+
+            <!-- Search Form -->
+            <form id="searchForm" class="space-y-3">
+                <div class="relative flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="relative flex-grow">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-gold-500/60 text-base">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Enter 03XXXXXXXXX or CNIC (e.g. 35202...)"
+                            required
+                            class="w-full premium-input rounded-2xl pl-11 pr-4 py-4 text-sm sm:text-base placeholder:text-white/20 font-mono font-semibold transition"
+                        />
+                    </div>
+                    <button
+                        type="submit"
+                        class="btn-gold px-8 py-4 text-xs sm:text-sm tracking-[0.12em] rounded-2xl flex items-center justify-center gap-2 cursor-pointer shrink-0 uppercase"
+                    >
+                        <span>Query</span>
+                        <i class="fa-solid fa-bolt"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- LOADING -->
+        <div id="loadingOverlay" style="display:none;" class="glass-card rounded-2xl p-6 text-center space-y-3 anim-rise">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gold-500/10 text-gold-500 text-lg">
+                <i class="fa-solid fa-circle-notch animate-spin"></i>
+            </div>
+            <div class="text-xs font-mono text-white/60 font-bold tracking-wider">✦ Extracting records from secure node ✦</div>
+            <div class="flex justify-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-500/40 animate-bounce" style="animation-delay:0s;"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-500/40 animate-bounce" style="animation-delay:0.12s;"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-500/40 animate-bounce" style="animation-delay:0.24s;"></span>
+            </div>
+        </div>
+
+        <!-- RESULTS -->
+        <div id="resultsSection" class="space-y-5"></div>
+
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                       -->
+    <!-- ============================================================ -->
+    <footer class="glass-premium border-t border-gold-500/10 mt-8 py-5 px-4 z-10">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-white/30 gap-2">
+            <div class="flex items-center space-x-2.5">
+                <span class="font-heading italic text-2xl text-gold-grad">Ali Raza</span>
+                <span class="font-extrabold text-white/50 text-[11px]">SIM DATA</span>
+                <span class="text-white/10">✦</span>
+                <span class="font-mono font-bold text-[10px] text-gold-500/60">TEAM RAZA 🚩🌝</span>
+            </div>
+            <div class="text-[10px] font-mono font-semibold text-white/25">
+                Status: <span class="text-emerald-400 font-bold">100% Original & Operational</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/923556020777" target="_blank" rel="noopener noreferrer" class="wa-premium" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast -->
+    <div id="toast">✦ Copied to Clipboard ✦</div>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT                                                   -->
+    <!-- ============================================================ -->
+    <script>
+        // =============================================
+        // 1. SPLASH
+        // =============================================
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                const splash = document.getElementById('welcomeSplash');
+                if (splash) {
+                    splash.classList.add('splash-out');
+                    setTimeout(() => splash.remove(), 700);
+                }
+            }, 2200);
+        });
+
+        // =============================================
+        // 2. LIVE CLOCK
+        // =============================================
+        function updateLiveClock() {
+            const el = document.getElementById('liveClock');
+            if (!el) return;
+            const now = new Date();
+            el.textContent = now.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+        }
+        updateLiveClock();
+        setInterval(updateLiveClock, 1000);
+
+        // =============================================
+        // 3. VISITOR IP
+        // =============================================
+        async function loadVisitorIP() {
+            const ipEl = document.getElementById('visitorIp');
+            try {
+                const r = await fetch('https://api.ipify.org?format=json');
+                const d = await r.json();
+                ipEl.textContent = d.ip || 'Unavailable';
+            } catch {
+                try {
+                    const r2 = await fetch('https://ipapi.co/json/');
+                    const d2 = await r2.json();
+                    ipEl.textContent = d2.ip || 'Unavailable';
+                } catch {
+                    ipEl.textContent = 'Protected';
+                }
+            }
+        }
+        loadVisitorIP();
+
+        // =============================================
+        // 4. BATTERY
+        // =============================================
+        function loadVisitorBattery() {
+            const batEl = document.getElementById('visitorBattery');
+            const iconEl = document.getElementById('batteryIcon');
+            if ('getBattery' in navigator) {
+                navigator.getBattery().then(battery => {
+                    function updateUI() {
+                        const level = Math.round(battery.level * 100);
+                        const charging = battery.charging;
+                        batEl.textContent = `${level}%${charging ? ' ⚡' : ''}`;
+                        if (charging) iconEl.className = 'fa-solid fa-bolt text-amber-400';
+                        else if (level <= 20) iconEl.className = 'fa-solid fa-battery-quarter text-rose-400';
+                        else if (level <= 50) iconEl.className = 'fa-solid fa-battery-half text-amber-400';
+                        else if (level <= 80) iconEl.className = 'fa-solid fa-battery-three-quarters text-emerald-400';
+                        else iconEl.className = 'fa-solid fa-battery-full text-emerald-400';
+                    }
+                    updateUI();
+                    battery.addEventListener('levelchange', updateUI);
+                    battery.addEventListener('chargingchange', updateUI);
+                }).catch(() => { batEl.textContent = 'N/A'; });
+            } else { batEl.textContent = 'N/A'; }
+        }
+        loadVisitorBattery();
+
+        // =============================================
+        // 5. CORE — Dual API with Auto Fallback
+        // =============================================
+
+        // ---- API Definitions ----
+        const API_CONFIGS = [
+            {
+                url: 'https://wasifali.biz.id/public_apis/sim-info-api.php?search=',
+                name: 'API v1 (Primary)',
+                short: 'v1'
+            },
+            {
+                url: 'https://sim-db-api.faizankhichi.me/?search=',
+                name: 'API v2 (Fallback)',
+                short: 'v2'
+            },
+            {
+                url: 'https://sim-db-api.faizankhichi.me/?query=',
+                name: 'API v2 (alt-query)',
+                short: 'v2q'
+            }
+        ];
+
+        // ---- Response Parser ----
+        // Handles multiple API response formats and field name variations
+        function parseApiResponse(data) {
+            if (!data) return null;
+
+            // Case 1: { ok: true, data: [...] }
+            if (data.data && Array.isArray(data.data) && data.data.length > 0) {
+                return normalizeRecords(data.data);
+            }
+
+            // Case 2: { status: true, data: [...] }
+            if (data.status && data.data && Array.isArray(data.data) && data.data.length > 0) {
+                return normalizeRecords(data.data);
+            }
+
+            // Case 3: { records: [...] }
+            if (data.records && Array.isArray(data.records) && data.records.length > 0) {
+                return normalizeRecords(data.records);
+            }
+
+            // Case 4: { result: [...] }
+            if (data.result && Array.isArray(data.result) && data.result.length > 0) {
+                return normalizeRecords(data.result);
+            }
+
+            // Case 5: Direct array
+            if (Array.isArray(data) && data.length > 0) {
+                return normalizeRecords(data);
+            }
+
+            // Case 6: Single object with phone/number/cnic fields
+            if (data.nbr || data.number || data.phone || data.cni || data.cnic) {
+                return normalizeRecords([data]);
+            }
+
+            // Case 7: { data: {...} } (single object wrapped)
+            if (data.data && !Array.isArray(data.data) && typeof data.data === 'object') {
+                return normalizeRecords([data.data]);
+            }
+
+            return null;
+        }
+
+        // ---- Normalize record fields ----
+        function normalizeRecords(records) {
+            return records.map(item => {
+                // Map all possible field name variations to standard keys
+                const nbr = item.nbr || item.number || item.phone || item.mobile || item.phone_number || item.contact || 'N/A';
+                const nam = item.nam || item.name || item.subscriber || item.holder || item.full_name || item.customer_name || item.owner || 'N/A';
+                const cni = item.cni || item.cnic || item.id_card || item.cnic_no || item.id || item.cnic_number || item.nic || 'N/A';
+                const adr = item.adr || item.address || item.addr || item.location || item.registered_address || item.full_address || 'N/A';
+                return { nbr, nam, cni, adr };
+            });
+        }
+
+        // ---- Try a single API ----
+        async function tryAPI(config, query) {
+            const url = config.url + encodeURIComponent(query);
+            console.log(`🌐 Trying ${config.name}: ${url}`);
+            try {
+                const response = await fetch(url);
+                if (!response.ok) {
+                    console.warn(`⚠️ ${config.name} returned status ${response.status}`);
+                    return null;
+                }
+                const text = await response.text();
+                // Try to parse JSON
+                let data;
+                try {
+                    data = JSON.parse(text);
+                } catch (e) {
+                    console.warn(`⚠️ ${config.name} returned non-JSON response`);
+                    return null;
+                }
+                const parsed = parseApiResponse(data);
+                if (parsed && parsed.length > 0) {
+                    console.log(`✅ ${config.name} returned ${parsed.length} record(s)`);
+                    return { records: parsed, source: config.short };
+                }
+                console.warn(`⚠️ ${config.name} returned empty/invalid data`);
+                return null;
+            } catch (err) {
+                console.warn(`❌ ${config.name} network error:`, err.message);
+                return null;
+            }
+        }
+
+        // =============================================
+        // 6. SEARCH HANDLER — Auto Fallback Chain
+        // =============================================
+        let searchResults = [];
+
+        document.getElementById('searchForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const query = document.getElementById('searchInput').value.trim();
+            if (!query) return;
+
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            const resultsSection = document.getElementById('resultsSection');
+            const badge = document.getElementById('activeApiBadge');
+
+            loadingOverlay.style.display = 'block';
+            resultsSection.innerHTML = '';
+            badge.textContent = '🔍 Searching...';
+
+            let finalRecords = null;
+            let sourceUsed = 'none';
+
+            // Try APIs in order until one works
+            for (const config of API_CONFIGS) {
+                const result = await tryAPI(config, query);
+                if (result && result.records && result.records.length > 0) {
+                    finalRecords = result.records;
+                    sourceUsed = config.short;
+                    badge.textContent = `✅ ${config.name}`;
+                    break;
+                }
+            }
+
+            loadingOverlay.style.display = 'none';
+
+            if (finalRecords && finalRecords.length > 0) {
+                searchResults = finalRecords;
+
+                let html = '';
+                const nodeType = sourceUsed === 'v1' ? 'Primary Node' : 'Fallback Node';
+
+                html += `
+                    <div class="glass-card rounded-2xl px-5 py-4 flex items-center justify-between text-xs anim-rise" style="animation-delay: 0.05s;">
+                        <div class="font-bold flex items-center gap-2 text-white/60">
+                            <i class="fa-solid fa-database text-gold-500"></i>
+                            Records: <span class="text-gold-grad font-black font-mono bg-gold-500/10 px-2.5 py-0.5 rounded-full border border-gold-500/20">${finalRecords.length}</span>
+                        </div>
+                        <div class="text-[10px] font-mono font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-full border border-emerald-500/15 flex items-center gap-1.5">
+                            <i class="fa-solid fa-bolt text-emerald-400/70"></i> ${nodeType}
+                        </div>
+                    </div>
+                `;
+
+                finalRecords.forEach((item, index) => {
+                    const delay = (index + 1) * 0.12;
+                    html += `
+                        <div class="glass-card rounded-3xl p-5 sm:p-6 space-y-4 anim-rise" style="animation-delay: ${delay}s;">
+                            <div class="flex justify-between items-center pb-3 border-b border-white/5">
+                                <span class="text-[10px] font-mono text-gold-500/80 bg-gold-500/8 px-3.5 py-1.5 rounded-full border border-gold-500/15 font-bold flex items-center gap-2">
+                                    <i class="fa-solid fa-sim-card text-gold-500/70"></i>
+                                    RECORD #${index + 1}
+                                </span>
+                                <button class="px-3.5 py-1.5 rounded-xl bg-white/5 hover:bg-gold-500/10 border border-white/5 hover:border-gold-500/20 text-xs text-white/60 hover:text-gold-400 transition flex items-center gap-1.5 cursor-pointer font-bold" onclick="copyCardData(${index})">
+                                    <i class="fa-regular fa-copy text-gold-500/60"></i> Copy Full
+                                </button>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+                                <div class="data-field p-4 rounded-2xl flex justify-between items-center group">
+                                    <div>
+                                        <span class="text-white/30 block text-[9px] font-mono uppercase font-bold tracking-wider mb-1">Mobile Number</span>
+                                        <span class="text-gold-400 font-mono font-extrabold text-sm">${item.nbr}</span>
+                                    </div>
+                                    <button class="w-8 h-8 rounded-xl bg-white/5 border border-white/5 hover:border-gold-500/30 text-white/40 hover:text-gold-400 transition flex items-center justify-center cursor-pointer opacity-0 group-hover:opacity-100" onclick="copyToClipboard('${item.nbr.replace(/'/g, "\\'")}')"><i class="fa-regular fa-copy"></i></button>
+                                </div>
+                                <div class="data-field p-4 rounded-2xl flex justify-between items-center group">
+                                    <div>
+                                        <span class="text-white/30 block text-[9px] font-mono uppercase font-bold tracking-wider mb-1">Subscriber Name</span>
+                                        <span class="font-heading italic text-white text-xl">${item.nam}</span>
+                                    </div>
+                                    <button class="w-8 h-8 rounded-xl bg-white/5 border border-white/5 hover:border-gold-500/30 text-white/40 hover:text-gold-400 transition flex items-center justify-center cursor-pointer opacity-0 group-hover:opacity-100" onclick="copyToClipboard('${item.nam.replace(/'/g, "\\'")}')"><i class="fa-regular fa-copy"></i></button>
+                                </div>
+                                <div class="data-field p-4 rounded-2xl flex justify-between items-center group">
+                                    <div>
+                                        <span class="text-white/30 block text-[9px] font-mono uppercase font-bold tracking-wider mb-1">CNIC / ID Card</span>
+                                        <span class="text-white/90 font-mono font-extrabold text-sm">${item.cni}</span>
+                                    </div>
+                                    <button class="w-8 h-8 rounded-xl bg-white/5 border border-white/5 hover:border-gold-500/30 text-white/40 hover:text-gold-400 transition flex items-center justify-center cursor-pointer opacity-0 group-hover:opacity-100" onclick="copyToClipboard('${item.cni.replace(/'/g, "\\'")}')"><i class="fa-regular fa-copy"></i></button>
+                                </div>
+                                <div class="data-field p-4 rounded-2xl flex justify-between items-center sm:col-span-2 group">
+                                    <div class="flex-grow pr-3">
+                                        <span class="text-white/30 block text-[9px] font-mono uppercase font-bold tracking-wider mb-1">Registered Address</span>
+                                        <span class="text-white/70 font-semibold leading-relaxed">${item.adr}</span>
+                                    </div>
+                                    <button class="w-8 h-8 rounded-xl bg-white/5 border border-white/5 hover:border-gold-500/30 text-white/40 hover:text-gold-400 transition flex items-center justify-center flex-shrink-0 cursor-pointer opacity-0 group-hover:opacity-100" onclick="copyToClipboard('${item.adr.replace(/'/g, "\\'")}')"><i class="fa-regular fa-copy"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                resultsSection.innerHTML = html;
+            } else {
+                badge.textContent = '⚠️ No results';
+                resultsSection.innerHTML = `
+                    <div class="glass-card rounded-2xl p-8 text-center text-rose-400/80 text-xs font-mono font-bold border border-rose-500/10 bg-rose-500/5 anim-rise">
+                        <i class="fa-solid fa-triangle-exclamation text-lg mb-2 block text-rose-400/60"></i>
+                        <span class="text-white/50">No records found for</span> "<span class="text-rose-300">${query}</span>"
+                        <div class="mt-2 text-[10px] text-white/20">Checked both data sources — no matches</div>
+                    </div>
+                `;
+            }
+        });
+
+        // =============================================
+        // 7. UTILITIES
+        // =============================================
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('✦ Copied to Clipboard ✦');
+            }).catch(() => {
+                // Fallback for older browsers
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                ta.remove();
+                showToast('✦ Copied to Clipboard ✦');
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        function copyCardData(index) {
+            if (searchResults && searchResults[index]) {
+                const item = searchResults[index];
+                const text = `ALI RAZA SIM DATA (TEAM RAZA 🚩🌝):\nNumber: ${item.nbr}\nName: ${item.nam}\nCNIC: ${item.cni}\nAddress: ${item.adr}`;
+                copyToClipboard(text);
+            }
+        }
+    </script>
+
+</body>
+</html>
